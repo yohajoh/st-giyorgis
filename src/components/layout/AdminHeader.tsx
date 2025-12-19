@@ -108,12 +108,6 @@ export const AdminHeader: React.FC = () => {
         {/* Controls */}
         <div className="flex items-center gap-2 lg:gap-3">
           {/* Notifications */}
-          <Link
-            to="https://quantum-sync-psi.vercel.app/"
-            className="px-4 py-2 rounded-xl bg-green-600/70"
-          >
-            Join Video
-          </Link>
           <div className="relative" ref={notificationsRef}>
             <Button
               variant="ghost"
