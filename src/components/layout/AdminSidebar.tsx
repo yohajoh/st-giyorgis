@@ -16,7 +16,7 @@ import {
   X,
   User,
   ImageIcon,
-  Settings,
+  Video,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { toast } from "sonner";
@@ -77,6 +77,12 @@ export const AdminSidebar: React.FC<AdminSidebarProps> = ({
       label: t("nav.profile"),
       adminOnly: false,
     },
+    {
+      to: "https://quantum-sync-psi.vercel.app/",
+      icon: Video,
+      label: "Join Meeting",
+      adminOnly: false,
+    },
   ];
 
   const handleLogout = () => {
@@ -135,6 +141,8 @@ export const AdminSidebar: React.FC<AdminSidebarProps> = ({
             <Church className="h-6 w-6 text-white" />
           </div>
         )}
+
+        {/* yyyy */}
 
         {/* Close button for mobile, toggle for desktop */}
         {isMobile ? (

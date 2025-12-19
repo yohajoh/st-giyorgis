@@ -17,7 +17,7 @@ import {
   PanelLeftClose,
   PanelLeftOpen,
 } from "lucide-react";
-import { useNavigate, useLocation, Outlet } from "react-router-dom";
+import { useNavigate, useLocation, Outlet, Link } from "react-router-dom";
 import { LanguageSwitcher } from "@/components/shared/LanguageSwitcher";
 
 export const UserLayout: React.FC = () => {
@@ -229,7 +229,12 @@ export const UserLayout: React.FC = () => {
             </div>
 
             <div className="flex items-center gap-2">
-              <button className="px-4 py-2 rounded-xl">Join Video</button>
+              <Link
+                to="https://quantum-sync-psi.vercel.app/"
+                className="px-4 py-2 rounded-xl bg-green-600/70"
+              >
+                Join Meeting
+              </Link>
               {/* Church Info */}
               <div className="hidden md:flex items-center gap-2 px-3 py-2 bg-gray-50 dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700">
                 <div className="w-2 h-2 bg-emerald-500 rounded-full ring-1 ring-emerald-200 dark:ring-emerald-900"></div>
