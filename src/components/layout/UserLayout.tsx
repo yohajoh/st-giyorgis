@@ -229,6 +229,7 @@ export const UserLayout: React.FC = () => {
             </div>
 
             <div className="flex items-center gap-2">
+              <button className="px-4 py-2 rounded-xl">Join Video</button>
               {/* Church Info */}
               <div className="hidden md:flex items-center gap-2 px-3 py-2 bg-gray-50 dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700">
                 <div className="w-2 h-2 bg-emerald-500 rounded-full ring-1 ring-emerald-200 dark:ring-emerald-900"></div>
