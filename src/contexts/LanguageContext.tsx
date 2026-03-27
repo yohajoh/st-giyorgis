@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useState, useEffect } from "react";
 import { Language } from "@/types";
-
+// this file is language switcher
 interface LanguageContextType {
   language: Language;
   setLanguage: (lang: Language) => void;
